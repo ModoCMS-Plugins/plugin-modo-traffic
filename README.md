@@ -26,7 +26,7 @@ Wymagania: PHP 8.0+, Modo CMS 3.0+.
 
 ## 2. Funkcje
 
-- odsłony, unikalni odwiedzający i dzisiejszy ruch,
+- odsłony, unikalni w ujęciu dziennym i dzisiejszy ruch,
 - wykres słupkowy dziennego ruchu,
 - najpopularniejsze strony z odsłonami i unikalnymi,
 - przeglądarki, systemy operacyjne i typy urządzeń,
@@ -56,7 +56,9 @@ Core’owa tabela `visits` nie przechowuje:
 - szczegółowych ścieżek lejka.
 
 Dlatego tych raportów nie ma. Boty i administratorzy są wykluczani już przez
-core’owy `Analytics`.
+core’owy `Analytics`. Dodatkowo Modo hashuje IP **per dzień**, więc „unikalni”
+w dłuższym okresie są sumą dziennych hashy — ta sama osoba może zostać
+policzona w kilku dniach.
 
 ---
 

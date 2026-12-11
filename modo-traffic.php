@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Modo Traffic
  * Description: Czytelne raporty ruchu z wbudowanej tabeli visits — strony, przeglądarki, systemy i urządzenia. Bez nowego trackera i bez zewnętrznych usług.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: multicolor-rgb
  * Author URI: https://ko-fi.com/multicolorplugins
  * Plugin URI: https://github.com/ModoCMS-Plugins/plugin-modo-traffic
@@ -15,7 +15,7 @@
 declare(strict_types=1);
 
 if (!defined('MODO_TRAFFIC_VERSION')) {
-    define('MODO_TRAFFIC_VERSION', '1.0.0');
+    define('MODO_TRAFFIC_VERSION', '1.0.1');
     define('MODO_TRAFFIC_ID', 'modo-traffic');
     define('MODO_TRAFFIC_DIR', __DIR__);
 }
@@ -585,7 +585,7 @@ if (!class_exists('ModoTraffic_Admin')) {
                     <li><?php ModoTraffic::e('browsers, operating systems and device types parsed from the User-Agent.'); ?></li>
                 </ul>
                 <h2><?php ModoTraffic::e('Limitations'); ?></h2>
-                <p><?php ModoTraffic::e('The core visits table does not store referrers or countries, so those reports are not available. Bot and admin traffic is already excluded by the core Analytics class.'); ?></p>
+                <p><?php ModoTraffic::e('The core visits table does not store referrers or countries, so those reports are not available. Bot and admin traffic is already excluded by the core Analytics class. Modo hashes the visitor IP per day, so period unique counts are daily hashes and may count the same visitor on multiple days.'); ?></p>
             </div>
             <?php
         }

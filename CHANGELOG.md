@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 – 2026-12-11
+
+- Clarified that period unique counts are daily IP hashes from the core tracker, not cross-day deduplicated visitors.
+- Updated the PL/EN labels and help text to match.
+
 ## 1.0.0 – 2026-12-11
 
 - First public release.

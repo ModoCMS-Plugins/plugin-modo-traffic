@@ -25,7 +25,7 @@ Requirements: PHP 8.0+, Modo CMS 3.0+.
 
 ## 2. Features
 
-- views, unique visitors and today's traffic,
+- views, daily unique hashes and today's traffic,
 - daily traffic bar chart,
 - top pages with views and unique visitors,
 - browsers, operating systems and device types,
@@ -55,7 +55,9 @@ The core `visits` table does not store:
 - detailed funnel paths.
 
 Those reports are therefore not available. Bots and administrators are already
-excluded by the core `Analytics` class.
+excluded by the core `Analytics` class. Modo hashes the visitor IP **per day**,
+so period “unique” counts are daily hashes and may include the same person on
+several days.
 
 ---
 
