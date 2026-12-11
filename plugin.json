@@ -1,0 +1,27 @@
+{
+  "id": "modo-traffic",
+  "name": "Modo Traffic",
+  "version": "1.0.0",
+  "author": "multicolor-rgb",
+  "author_url": "https://ko-fi.com/multicolorplugins",
+  "plugin_url": "https://github.com/ModoCMS-Plugins/plugin-modo-traffic",
+  "donate_url": "https://ko-fi.com/multicolorplugins",
+  "entry": "modo-traffic.php",
+  "license": "MIT",
+  "description": "Czytelne raporty ruchu z wbudowanej tabeli visits — strony, przeglądarki, systemy i urządzenia. Bez nowego trackera i bez zewnętrznych usług.",
+  "description_en": "Readable traffic reports from the built-in visits table — pages, browsers, operating systems and devices. No new tracker and no external services.",
+  "languages": ["pl", "en"],
+  "tags": ["analytics", "traffic", "statistics", "privacy"],
+  "credits": [
+    {
+      "name": "TrafficLens",
+      "author": "risingisland",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-TrafficLens",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    }
+  ],
+  "requires": {
+    "php": ">=8.0",
+    "modo": ">=3.0"
+  }
+}
